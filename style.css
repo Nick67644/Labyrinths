@@ -18,3 +18,12 @@ p {
   margin-top: 15px;
   text-align: center;
 }
+
+@media screen and (max-width: 578px) {
+
+  #imgtext {
+    width: 250px;
+    height: 125px;
+  }
+
+}
